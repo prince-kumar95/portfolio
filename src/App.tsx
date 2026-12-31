@@ -78,49 +78,110 @@ const RESULTS = [
   },
 ];
 
-const STACK = [
-  { icon: Braces, label: 'TypeScript' },
-  { icon: Braces, label: 'JavaScript' },
-  { icon: Braces, label: 'Python' },
-  { icon: Braces, label: 'Java' },
-  { icon: Database, label: 'SQL' },
-  { icon: Braces, label: 'HTML / CSS' },
-  { icon: Server, label: 'Node.js' },
-  { icon: Server, label: 'NestJS' },
-  { icon: Server, label: 'Express.js' },
-  { icon: Server, label: 'Fastify' },
-  { icon: Server, label: 'Spring' },
-  { icon: Server, label: 'Spring Boot' },
-  { icon: Workflow, label: 'FastAPI' },
-  { icon: Workflow, label: 'Flask' },
-  { icon: Workflow, label: 'REST APIs' },
-  { icon: Layers, label: 'React' },
-  { icon: Layers, label: 'Redux / Zustand' },
-  { icon: Layers, label: 'Tailwind' },
-  { icon: Layers, label: 'Styled Components' },
-  { icon: Database, label: 'MongoDB' },
-  { icon: Database, label: 'PostgreSQL' },
-  { icon: Database, label: 'Redis' },
-  { icon: Database, label: 'Snowflake' },
-  { icon: Cloud, label: 'AWS' },
-  { icon: Cloud, label: 'Lambda / S3' },
-  { icon: Cloud, label: 'SQS / SNS' },
-  { icon: Cloud, label: 'EC2 / ECS / EKS' },
-  { icon: Cloud, label: 'CloudWatch / IAM' },
-  { icon: Cloud, label: 'Secrets / KMS' },
-  { icon: Workflow, label: 'Message Queues' },
-  { icon: GitBranch, label: 'CodePipeline / CodeBuild' },
-  { icon: GitBranch, label: 'CI / CD' },
-  { icon: GitBranch, label: 'Docker' },
-  { icon: Cpu, label: 'Jest / TDD / BDD' },
-  { icon: Cpu, label: 'Unit / Integration / E2E' },
-  { icon: Cpu, label: 'System Design' },
-  { icon: Cpu, label: 'Microservices' },
-  { icon: Cpu, label: 'Distributed Systems' },
-  { icon: Cpu, label: 'Scalability' },
-  { icon: Cpu, label: 'Event-driven Architecture' },
-  { icon: GitBranch, label: 'Release & Incident Management' },
-  { icon: GitBranch, label: 'Feature Flag Management' },
+const SKILL_CATEGORIES = [
+  {
+    title: 'Languages',
+    icon: Braces,
+    skills: ['TypeScript', 'JavaScript', 'Python', 'Java', 'SQL', 'HTML / CSS'],
+  },
+  {
+    title: 'Backend',
+    icon: Server,
+    skills: ['Node.js', 'NestJS', 'Express.js', 'FastAPI', 'Flask', 'Fastify', 'REST APIs', 'Spring', 'Spring Boot'],
+  },
+  {
+    title: 'Frontend',
+    icon: Layers,
+    skills: ['React', 'Redux / Zustand', 'Tailwind', 'Styled Components'],
+  },
+  {
+    title: 'Databases',
+    icon: Database,
+    skills: ['MongoDB', 'PostgreSQL', 'SQL', 'Redis', 'Snowflake'],
+  },
+  {
+    title: 'Cloud',
+    icon: Cloud,
+    skills: [
+      'AWS',
+      'Lambda',
+      'S3',
+      'SQS',
+      'SNS',
+      'EC2',
+      'ECS / EKS',
+      'CloudWatch',
+      'IAM',
+      'Secrets Manager',
+      'KMS',
+      'CodePipeline',
+      'CodeBuild',
+      'Message Queues',
+    ],
+  },
+  {
+    title: 'Testing & Quality',
+    icon: Cpu,
+    skills: ['Jest', 'TDD', 'BDD', 'Unit Testing', 'Integration Testing', 'E2E Testing'],
+  },
+  {
+    title: 'Architecture',
+    icon: Workflow,
+    skills: ['System Design', 'Microservices', 'APIs', 'Distributed Systems', 'Scalability', 'Event-driven'],
+  },
+  {
+    title: 'DevOps',
+    icon: GitBranch,
+    skills: [
+      'CI / CD',
+      'Docker',
+      'CloudWatch',
+      'Release Management',
+      'Incident Management',
+      'Feature Flag Management',
+    ],
+  },
+];
+
+const PERSONAL_PROJECTS = [
+  {
+    name: 'Ecommerce App',
+    description:
+      'A Java and Spring-based e-commerce application with product controllers, services, repositories, and Maven configuration.',
+    tags: ['Java', 'Spring', 'REST API', 'Maven'],
+    url: 'https://github.com/prince-kumar95/ecommApp',
+  },
+  {
+    name: 'Text-Summarizer',
+    description:
+      'A Python text summarization project implemented in a Jupyter notebook for experimenting with document summarization workflows.',
+    tags: ['Python', 'Jupyter Notebook', 'Data Science'],
+    url: 'https://github.com/prince-kumar95/Text-Summarizer',
+  },
+  {
+    name: 'Agentic LangGraph',
+    description:
+      'A private Python project exploring agentic workflows, graph-based orchestration, and tool-using AI applications.',
+    tags: ['Python', 'LangGraph', 'AI Agents'],
+    url: 'https://github.com/prince-kumar95/agenticLanggraph',
+    private: true,
+  },
+  {
+    name: 'LangChain Updated',
+    description:
+      'A private Python project for building and experimenting with updated LangChain applications and AI workflows.',
+    tags: ['Python', 'LangChain', 'LLM'],
+    url: 'https://github.com/prince-kumar95/langchainupdated',
+    private: true,
+  },
+  {
+    name: 'Trading Agents',
+    description:
+      'A private Python project focused on agent-based trading workflows, market analysis, and automated decision support.',
+    tags: ['Python', 'AI Agents', 'Trading'],
+    url: 'https://github.com/prince-kumar95/Trading_Agents',
+    private: true,
+  },
 ];
 
 const PRINCIPLES = [
@@ -159,6 +220,7 @@ export default function App() {
           <nav className="hidden items-center gap-7 font-mono text-xs text-zinc-400 sm:flex">
             <a href="#career" className="hover:text-zinc-100 transition-colors">career</a>
             <a href="#results" className="hover:text-zinc-100 transition-colors">results</a>
+            <a href="#projects" className="hover:text-zinc-100 transition-colors">projects</a>
             <a href="#stack" className="hover:text-zinc-100 transition-colors">stack</a>
             <a href="#contact" className="hover:text-zinc-100 transition-colors">contact</a>
             <a
@@ -304,18 +366,69 @@ export default function App() {
           </div>
         </section>
 
+        {/* Personal projects */}
+        <section id="projects" className="py-20 sm:py-28">
+          <SectionHeading index="03" eyebrow="projects" title="Personal projects" />
+          <div className="grid gap-4 sm:grid-cols-2">
+            {PERSONAL_PROJECTS.map((project, i) => (
+              <a
+                key={project.name}
+                href={project.url}
+                target="_blank"
+                rel="noreferrer"
+                className="reveal group glass rounded-2xl p-6 hover:border-emerald-400/30 hover:-translate-y-1 transition-all duration-300"
+                style={{ '--reveal-delay': `${i * 100}ms` } as React.CSSProperties}
+              >
+                <div className="flex items-start justify-between gap-4">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <h3 className="font-display text-xl font-semibold text-zinc-100">
+                      {project.name}
+                    </h3>
+                    {'private' in project && project.private && (
+                      <span className="rounded-full border border-amber-400/25 bg-amber-400/[0.08] px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider text-amber-300">
+                        private
+                      </span>
+                    )}
+                  </div>
+                  <ArrowUpRight
+                    size={18}
+                    className="shrink-0 text-zinc-500 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-emerald-300"
+                  />
+                </div>
+                <p className="mt-3 text-sm leading-relaxed text-zinc-400">
+                  {project.description}
+                </p>
+                <div className="mt-5 flex flex-wrap gap-2">
+                  {project.tags.map((tag) => (
+                    <Tag key={tag}>{tag}</Tag>
+                  ))}
+                </div>
+              </a>
+            ))}
+          </div>
+        </section>
+
         {/* Stack + How I work */}
         <section id="stack" className="py-20 sm:py-28">
-          <SectionHeading index="03" eyebrow="stack" title="Tools of the trade" />
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-            {STACK.map(({ icon: Icon, label }, i) => (
+          <SectionHeading index="04" eyebrow="stack" title="Tools of the trade" />
+          <div className="grid gap-4 md:grid-cols-2">
+            {SKILL_CATEGORIES.map(({ title, icon: Icon, skills }, i) => (
               <div
-                key={label}
-                className="reveal glass flex flex-col items-center gap-3 rounded-2xl px-4 py-6 hover:border-emerald-400/30 hover:-translate-y-1 transition-all duration-300"
-                style={{ '--reveal-delay': `${i * 60}ms` } as React.CSSProperties}
+                key={title}
+                className="reveal glass rounded-2xl p-6 hover:border-white/[0.16] transition-colors duration-300"
+                style={{ '--reveal-delay': `${i * 70}ms` } as React.CSSProperties}
               >
-                <Icon size={22} strokeWidth={1.5} className="text-emerald-300" />
-                <span className="font-mono text-xs text-zinc-300">{label}</span>
+                <div className="flex items-center gap-3 border-b border-white/[0.07] pb-4">
+                  <div className="flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/[0.04] text-emerald-300">
+                    <Icon size={17} strokeWidth={1.75} />
+                  </div>
+                  <h3 className="font-display font-semibold text-zinc-100">{title}</h3>
+                </div>
+                <div className="mt-4 flex flex-wrap gap-2">
+                  {skills.map((skill) => (
+                    <Tag key={skill}>{skill}</Tag>
+                  ))}
+                </div>
               </div>
             ))}
           </div>
