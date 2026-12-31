@@ -4,7 +4,7 @@ set -e
 
 while read -r local_ref local_sha remote_ref remote_sha; do
   if [ "$remote_ref" = "refs/heads/main" ]; then
-    npm run build
+    pnpm run build
     node scripts/deploy-pages.mjs
   fi
 done

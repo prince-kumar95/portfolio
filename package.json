@@ -10,7 +10,7 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit -p tsconfig.app.json",
     "prepare": "git config core.hooksPath .githooks",
-    "deploy:pages": "npm run build && node scripts/deploy-pages.mjs"
+    "deploy:pages": "pnpm run build && node scripts/deploy-pages.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.57.4",
