@@ -1,0 +1,10 @@
+#!/usr/bin/env sh
+
+set -e
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+  if [ "$remote_ref" = "refs/heads/main" ]; then
+    npm run build
+    node scripts/deploy-pages.mjs
+  fi
+done
