@@ -20,61 +20,107 @@ const CAREER = [
   {
     role: 'Senior Software Engineer',
     company: 'Cimpress India Pvt Ltd',
-    period: '2023 — Present',
+    period: '04/2024 — Present',
     current: true,
     description:
-      'Building product-facing web platforms and microservices with a focus on APIs, integrations, testing, and reliability. Recent work includes order workflow improvements through SNS and SQS based integration.',
-    tags: ['TypeScript', 'Node.js', 'AWS', 'Microservices'],
+      'Delivering full-stack features across backend services, React applications, integrations, testing, and platform improvements. Introduced automated E2E regression testing and CI/CD integration, simplified data models, and led shared component refactoring to reduce technical debt.',
+    tags: [
+      'TypeScript',
+      'Java',
+      'Python',
+      'Node.js',
+      'Spring Boot',
+      'FastAPI',
+      'MongoDB',
+      'AWS',
+      'Microservices',
+      'Distributed Systems',
+    ],
   },
   {
     role: 'Software Engineer',
     company: 'Cimpress India Pvt Ltd',
-    period: '2021 — 2023',
+    period: '04/2022 — 03/2024',
     current: false,
     description:
-      'Worked on product engineering problems across backend and integrations, deepening experience with distributed services and production systems.',
-    tags: ['Node.js', 'React', 'APIs'],
+      'Led LogoMaker API and integration work including Logos V2, Brand Kit, Icon Sourcing/Curation, and MCP order workflows. Migrated icon and colour data with BDD/TDD coverage and improved integrations and production reliability.',
+    tags: ['Node.js', 'NestJS', 'Express.js', 'React', 'MongoDB', 'AWS', 'Java', 'Python', 'BDD/TDD'],
   },
   {
     role: 'Trainee — Software Engineer',
     company: 'Cimpress India Pvt Ltd',
-    period: '2020 — 2021',
+    period: '02/2021 — 03/2022',
     current: false,
     description:
-      'Started in a trainee software engineering role before moving into full software engineering work.',
-    tags: ['Fundamentals', 'Web'],
+      'Built backend APIs and full-stack features for order fulfillment, checkout, colour palette, and LogoMaker integrations. Introduced event-driven order processing that reduced confirmation and download wait time from roughly five minutes to under 20 seconds.',
+    tags: ['Node.js', 'NestJS', 'TypeScript', 'React', 'MongoDB', 'AWS', 'Java', 'Python'],
   },
 ];
 
 const RESULTS = [
   {
-    metric: '2 min → 30 sec',
-    title: 'Faster logo order flow management',
-    description:
-      'Built an MCP integration in the logos API using SNS and SQS, cutting order flow management time sharply.',
-  },
-  {
     metric: '~5 min → <20 sec',
-    title: 'Reduced order confirmation and download wait time',
+    title: 'Faster order confirmation and download',
     description:
-      'Improved the order confirmation and download experience by shortening end-to-end waiting time.',
+      'Introduced event-driven order processing and MCP integrations for product configuration, fulfillment, pricing, and order-status workflows.',
   },
   {
     metric: '6+ per quarter',
-    title: 'Delivered APIs and integrations regularly',
-    description: 'Shipped APIs and integrations at a steady, dependable pace across quarters.',
+    title: 'APIs and integrations delivered consistently',
+    description:
+      'Built and maintained product-facing backend, integration, migration, and reliability features across quarterly release cycles.',
+  },
+  {
+    metric: '20+ scenarios',
+    title: 'Automated regression coverage per release',
+    description:
+      'Improved release confidence and reduced manual QA work through E2E automation and CI/CD integration.',
   },
 ];
 
 const STACK = [
   { icon: Braces, label: 'TypeScript' },
+  { icon: Braces, label: 'JavaScript' },
+  { icon: Braces, label: 'Python' },
+  { icon: Braces, label: 'Java' },
+  { icon: Database, label: 'SQL' },
+  { icon: Braces, label: 'HTML / CSS' },
   { icon: Server, label: 'Node.js' },
+  { icon: Server, label: 'NestJS' },
+  { icon: Server, label: 'Express.js' },
+  { icon: Server, label: 'Fastify' },
+  { icon: Server, label: 'Spring' },
+  { icon: Server, label: 'Spring Boot' },
+  { icon: Workflow, label: 'FastAPI' },
+  { icon: Workflow, label: 'Flask' },
+  { icon: Workflow, label: 'REST APIs' },
   { icon: Layers, label: 'React' },
-  { icon: Cloud, label: 'AWS' },
-  { icon: Workflow, label: 'SNS / SQS' },
+  { icon: Layers, label: 'Redux / Zustand' },
+  { icon: Layers, label: 'Tailwind' },
+  { icon: Layers, label: 'Styled Components' },
+  { icon: Database, label: 'MongoDB' },
   { icon: Database, label: 'PostgreSQL' },
+  { icon: Database, label: 'Redis' },
+  { icon: Database, label: 'Snowflake' },
+  { icon: Cloud, label: 'AWS' },
+  { icon: Cloud, label: 'Lambda / S3' },
+  { icon: Cloud, label: 'SQS / SNS' },
+  { icon: Cloud, label: 'EC2 / ECS / EKS' },
+  { icon: Cloud, label: 'CloudWatch / IAM' },
+  { icon: Cloud, label: 'Secrets / KMS' },
+  { icon: Workflow, label: 'Message Queues' },
+  { icon: GitBranch, label: 'CodePipeline / CodeBuild' },
   { icon: GitBranch, label: 'CI / CD' },
+  { icon: GitBranch, label: 'Docker' },
+  { icon: Cpu, label: 'Jest / TDD / BDD' },
+  { icon: Cpu, label: 'Unit / Integration / E2E' },
+  { icon: Cpu, label: 'System Design' },
   { icon: Cpu, label: 'Microservices' },
+  { icon: Cpu, label: 'Distributed Systems' },
+  { icon: Cpu, label: 'Scalability' },
+  { icon: Cpu, label: 'Event-driven Architecture' },
+  { icon: GitBranch, label: 'Release & Incident Management' },
+  { icon: GitBranch, label: 'Feature Flag Management' },
 ];
 
 const PRINCIPLES = [
@@ -115,9 +161,17 @@ export default function App() {
             <a href="#results" className="hover:text-zinc-100 transition-colors">results</a>
             <a href="#stack" className="hover:text-zinc-100 transition-colors">stack</a>
             <a href="#contact" className="hover:text-zinc-100 transition-colors">contact</a>
+            <a
+              href="https://flowcv.com/resume/ve9bsgoeius3"
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-zinc-100 transition-colors"
+            >
+              resume
+            </a>
           </nav>
           <a
-            href="mailto:prince@cimpressindiap"
+            href="mailto:prince.tiwari7845@gmail.com"
             className="rounded-full bg-emerald-400 px-4 py-1.5 font-mono text-xs font-semibold text-ink-950 hover:bg-emerald-300 transition-colors"
           >
             hire me
@@ -140,10 +194,10 @@ export default function App() {
               Prince <span className="text-gradient">Kumar</span>
             </h1>
             <p className="mt-5 text-lg sm:text-xl leading-relaxed text-zinc-400">
-              Senior software engineer building{' '}
-              <span className="text-zinc-100">product-facing web platforms</span> and{' '}
-              <span className="text-zinc-100">microservices</span> — where reliability meets the
-              speed of the order flow.
+              Senior full-stack engineer building{' '}
+              <span className="text-zinc-100">product-facing web platforms</span>,{' '}
+              <span className="text-zinc-100">microservices</span>, and reliable integrations across
+              React, Node.js, Java, Python, and AWS.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3 lg:justify-start">
               <a
@@ -217,7 +271,7 @@ export default function App() {
                 <h3 className="font-display font-semibold text-zinc-100">
                   B.E. Aeronautical Engineering
                 </h3>
-                <p className="mt-0.5 text-sm text-zinc-400">ACS College of Engineering</p>
+                <p className="mt-0.5 text-sm text-zinc-400">ACS College of Engineering · 2019</p>
               </div>
             </div>
           </div>
@@ -297,17 +351,31 @@ export default function App() {
               Looking for full stack, backend, or frontend engineering roles. If your team ships
               product-facing platforms, I'd love to talk.
             </p>
-            <a
-              href="mailto:prince.tiwari7845@gmail.com"
-              className="group mt-8 inline-flex items-center gap-2.5 rounded-full bg-emerald-400 px-8 py-3.5 font-medium text-ink-950 hover:bg-emerald-300 transition-all"
-            >
-              <Mail size={17} />
-              prince.tiwari7845@gmail.com
-              <ArrowUpRight
-                size={16}
-                className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-              />
-            </a>
+            <div className="mt-8 flex flex-wrap justify-center gap-3">
+              <a
+                href="mailto:prince.tiwari7845@gmail.com"
+                className="group inline-flex items-center gap-2.5 rounded-full bg-emerald-400 px-8 py-3.5 font-medium text-ink-950 hover:bg-emerald-300 transition-all"
+              >
+                <Mail size={17} />
+                prince.tiwari7845@gmail.com
+                <ArrowUpRight
+                  size={16}
+                  className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                />
+              </a>
+              <a
+                href="https://flowcv.com/resume/ve9bsgoeius3"
+                target="_blank"
+                rel="noreferrer"
+                className="group inline-flex items-center gap-2.5 rounded-full border border-emerald-400/30 px-8 py-3.5 font-medium text-emerald-200 hover:border-emerald-400/60 transition-all"
+              >
+                View resume
+                <ArrowUpRight
+                  size={16}
+                  className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                />
+              </a>
+            </div>
           </div>
         </section>
 
