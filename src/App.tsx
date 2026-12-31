@@ -298,11 +298,11 @@ export default function App() {
               product-facing platforms, I'd love to talk.
             </p>
             <a
-              href="mailto:prince@cimpressindiap"
+              href="mailto:prince.tiwari7845@gmail.com"
               className="group mt-8 inline-flex items-center gap-2.5 rounded-full bg-emerald-400 px-8 py-3.5 font-medium text-ink-950 hover:bg-emerald-300 transition-all"
             >
               <Mail size={17} />
-              prince@cimpressindiap
+              prince.tiwari7845@gmail.com
               <ArrowUpRight
                 size={16}
                 className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
