@@ -164,7 +164,6 @@ const PERSONAL_PROJECTS = [
       'A private Python project exploring agentic workflows, graph-based orchestration, and tool-using AI applications.',
     tags: ['Python', 'LangGraph', 'AI Agents'],
     url: 'https://github.com/prince-kumar95/agenticLanggraph',
-    private: true,
   },
   {
     name: 'LangChain Updated',
@@ -172,7 +171,6 @@ const PERSONAL_PROJECTS = [
       'A private Python project for building and experimenting with updated LangChain applications and AI workflows.',
     tags: ['Python', 'LangChain', 'LLM'],
     url: 'https://github.com/prince-kumar95/langchainupdated',
-    private: true,
   },
   {
     name: 'Trading Agents',
